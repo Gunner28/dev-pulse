@@ -1,0 +1,28 @@
+# Collected telemetry — machine-specific and privacy-sensitive.
+# The database records the names of every process you run; it is never
+# committed. Delete it freely, the schema is recreated on next launch.
+devpulse.db
+devpulse.db-journal
+*.sqlite
+*.sqlite3
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# Scratch
+notes_dump.txt
+*.log

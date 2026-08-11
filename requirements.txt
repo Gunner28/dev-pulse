@@ -1,0 +1,14 @@
+# Core sampling + storage
+psutil>=5.9.0
+SQLAlchemy>=2.0.0
+
+# Dashboard
+streamlit>=1.40.0
+plotly>=5.20.0
+pandas>=2.2.0
+
+# macOS menu-bar launcher (optional — the CLI works without it)
+rumps>=0.4.0
+
+# Packaging (optional)
+py2app>=0.28.0
